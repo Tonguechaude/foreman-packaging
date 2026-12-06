@@ -2,7 +2,7 @@
 %global gem_name rabl
 
 Name: rubygem-%{gem_name}
-Version: 0.19.1
+Version: 0.19.2
 Release: 1%{?dist}
 Summary: General ruby templating with json, bson, xml and msgpack support
 License: MIT
@@ -59,6 +59,9 @@ cp -a .%{gem_dir}/* \
 %doc %{gem_instdir}/SECURITY.md
 
 %changelog
+* Sun Dec  6 04:15:04 UTC 2026 Foreman Packaging Automation <packaging@theforeman.org> - 0.19.2-1
+- Update to 0.19.2
+
 * Sun Nov  8 04:14:49 UTC 2026 Foreman Packaging Automation <packaging@theforeman.org> - 0.19.1-1
 - Update to 0.19.1
 
